@@ -1,0 +1,20 @@
+{
+  "release": {
+    "channel": "bajtquest-teacher-stable-v1",
+    "file": "BajtQuest-Nauczyciel-1.3.7-ea8e4012690a2aae.zip",
+    "from": [
+      "1.2.10",
+      "1.3",
+      "1.3.1",
+      "1.3.2",
+      "1.3.3",
+      "1.3.4",
+      "1.3.5",
+      "1.3.6"
+    ],
+    "sha256": "ea8e4012690a2aae29b27b65c46a87fa9dd8d9de1b7fe3ed59d78521cc798d63",
+    "size": 710598,
+    "version": "1.3.7"
+  },
+  "signature": "zaB2V3SFeQma6L3zbOXD3hhaGRAkGt7QwgEeR22SpdLXKAN/j2LvknfBjq6/VOMwGVckPtg1csHNEET70D+3GrDwmTN+KgdhxaFkB3P2QbtOKdNoP2t9WqXWeKACXY2edz5oXCXAB8k31u2sI/qUZIIXUc50zF+r4BCt9/j0TNq4WOOxMkN5jLEBSy5qdfMm/Q0qg8IpnAlJMHEgXtMke4muWc/+6BO9v2HacBf/sjVCxL+dq3/GUwkDO5OkQKd4S2MvmcPrlC0T7KixfQCZa6SzmT+ouXu7sToiqgU3sva1GYHiZGDsS1VluunWozqWLzBDTL/4MfqHFGbv+COfThCLbebuTzxIdmh1D8SzpfnwA9/RpfqO7OptQaW4KJZ9B5CMNxQNdK5bI0TsMxCpfBrpJS58eroysmPeGGJMnbyYBBZjKX5qeZSzQ5Wx4aSOQtGkvflOvq//8nphILvTl63LPEsR0ToYIWp+cVfT/LfFPvyqU7GDDIcKt+/pHNls"
+}
