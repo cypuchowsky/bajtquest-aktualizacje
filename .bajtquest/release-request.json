@@ -1,10 +1,10 @@
 {
   "channel": "bajtquest-teacher-stable-v1",
-  "file": "BajtQuest-Nauczyciel-1.4.1-3e14bd2e3dd54307.zip",
+  "file": "BajtQuest-Nauczyciel-1.4.2-8b3d540c63437400.zip",
   "from": [
-    "1.4"
+    "1.4.1"
   ],
-  "sha256": "3e14bd2e3dd54307fa304f7e708c0e5cc0da7ed11b582c5f1b7acdc532169521",
-  "size": 52196,
-  "version": "1.4.1"
+  "sha256": "8b3d540c63437400d7ba98ce03e8ea16d44481b8ec35b9fc8c505454b9297290",
+  "size": 58872,
+  "version": "1.4.2"
 }
