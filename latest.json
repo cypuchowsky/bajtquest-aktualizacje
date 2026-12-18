@@ -1,13 +1,13 @@
 {
   "release": {
     "channel": "bajtquest-teacher-stable-v1",
-    "file": "BajtQuest-Nauczyciel-1.3.8-b98f80215dd85259.zip",
+    "file": "BajtQuest-Nauczyciel-1.3.9-22f9cb5523457351.zip",
     "from": [
-      "1.3.7"
+      "1.3.8"
     ],
-    "sha256": "b98f80215dd85259151451732d2ed5474a90fa3425387fe6e2aff675dde67cfb",
-    "size": 49386,
-    "version": "1.3.8"
+    "sha256": "22f9cb55234573518da01155aaf07f8c84141a20b7e78ec2329c67e50e10ebf7",
+    "size": 191881,
+    "version": "1.3.9"
   },
-  "signature": "+MJconvQnVwp0U/0iovpN1Z7KLwRFj6BwtFAn/j/OAXRCIdsktcSq7U9voqhO1bg72UrtpOnfaVPfAZyGnAfCzo1vrutsnQ+LLTNFCKzxDRkyTQnzdjnanYB4mRiOfd1XtWD1YAn3QF4QZi9ytYGDf3FzgkBNE0OvnMbwoe0HS9D3Kq2uvkHyC6765/1ac/ZnNXDwyGJX1wgTzsqyx/Y2vDEL3giZAZkBjHlUrn3glepRfoodftsDuN5ENLtrOZcNSbanuFFKTcyhzh2D5476IaTTPD8biwO+dFtiwpNlorYyuGqsANmAoy0dnGD8KgnJZ5CRnwnIS9hJ+xQHZUNYTKO/yvgBfk+DNKkyCl7lCnmhLPfD5vZvys9EwQFVhf/WJvL6C3J1BJZ7JqwVBYT/EfBB+Zme8BKhbxZrRdfpVb4+kh7TJZABSopch7sgFjCEAVybfmag6Ic12IceHSXVOekXZg85aci6pdVCzvuFXRawnwPfC/i0LRYKPlWJIK8"
+  "signature": "lEQVSGOHBXN1zGTfMMhY2iOv+lljaq//sQ2jvNSvQywC8seRXpqt3tt/CuaiuqCTXu5g0ew86Z5Ou5Bqnx2lOCWcE3wno9ZWZbunZSNz61RTTfziVb5mLeOzhuoqPwfU95mMJE8uLWCyt8pmIsY8Ds1t9jQ3X9FYdAyHZ9ez1q3WIgmQXaorIyr3ZCmsQB4TwyWLYklyJtQs+W+/QPfdRPvWK18sHUk5EYv2HAcyoYbHyvUKWmmwoq9vGNMmdubRDXVM7ug+JNLJiMKiq9NftU/w9GJ2buR0Yly19QU6wZ7Z2U7SE4PlpNjv+HFO+WytYZ3o5jY7kPgKLXX0dJ1oV+u4nZe8x2eazeEn4EyS5w0+MZFliv7BIXid4ma8U4tmPQ5tDasJPuv/+iZXVNaPxm1LeS0TGXEMRzBD2K/57yMAIfX31pVT2xzY/hTaG+HVs0NZrL6bvcJydL9fZnNkJIehvwMlCdk6XwpSiNhNK8pca/CnuzIJ8JR0pqhx/H/2"
 }
