@@ -1,12 +1,13 @@
 {
   "channel": "bajtquest-teacher-stable-v1",
-  "file": "BajtQuest-Nauczyciel-2.1-7ef76b1c7c5d7b70.zip",
+  "file": "BajtQuest-Nauczyciel-2.2-5624ba5718b8a566.zip",
   "from": [
     "1.8",
     "1.9",
-    "2.0"
+    "2.0",
+    "2.1"
   ],
-  "sha256": "7ef76b1c7c5d7b70f6736e3a6ee848ca008e86e3c48a289922611941e7c8f485",
-  "size": 2146739,
-  "version": "2.1"
+  "sha256": "5624ba5718b8a56654f265e7658e2297307e50972a5a790f7198cffdefe65bbf",
+  "size": 2165298,
+  "version": "2.2"
 }
